@@ -1,0 +1,29 @@
+{
+    "Results": [
+        {
+            "resourceId": "sg-mock-danger-security-group",
+            "configuration": {
+                "groupName": "launch-wizard-demo",
+                "ipPermissions": [
+                    {
+                        "ipProtocol": "tcp",
+                        "fromPort": 22,
+                        "toPort": 22,
+                        "ipRanges": [
+                            {
+                                "cidrIp": "0.0.0.0/0"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "resourceId": "subnet-mock-public-1a",
+            "configuration": {
+                "subnetId": "subnet-123456789demo",
+                "vpcId": "vpc-00000000demo"
+            }
+        }
+    ]
+}
